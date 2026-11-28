@@ -1,0 +1,47 @@
+{
+  "version": 1,
+  "skills": {
+    "cargo-fallow": {
+      "source": "fallow-rs/fallow-skills",
+      "sourceType": "github",
+      "skillPath": "fallow/skills/cargo-fallow/SKILL.md",
+      "computedHash": "108c55c6bc8fcf6eb26ebfa7bd11aea3f6c02aff051948c840ad0ff7a1008abf"
+    },
+    "fallow": {
+      "source": "fallow-rs/fallow-skills",
+      "sourceType": "github",
+      "skillPath": "fallow/skills/fallow/SKILL.md",
+      "computedHash": "b5f390ec50dfa31b43f2fba258ffe531cb3ce0bbb0b90cbac59308cff14d75ee"
+    },
+    "fallow-cloud-setup": {
+      "source": "fallow-rs/fallow-skills",
+      "sourceType": "github",
+      "skillPath": "fallow/skills/fallow-cloud-setup/SKILL.md",
+      "computedHash": "db3699da5f1b025171425edf27dd43d7e1199da6f8a2e801ecd872fa852c0b5c"
+    },
+    "fallow-codex-onboarding": {
+      "source": "fallow-rs/fallow-skills",
+      "sourceType": "github",
+      "skillPath": "fallow/skills/fallow-codex-onboarding/SKILL.md",
+      "computedHash": "7e814f7157336eeefac0151e1cbc486dca43541d9726483ca0c2af750de224c1"
+    },
+    "fallow-mutation": {
+      "source": "fallow-rs/fallow-skills",
+      "sourceType": "github",
+      "skillPath": "fallow/skills/fallow-mutation/SKILL.md",
+      "computedHash": "11a88b37b13222503031fc90fdb4f48813583b46d4be384393b425bf4db69425"
+    },
+    "fallow-review": {
+      "source": "fallow-rs/fallow-skills",
+      "sourceType": "github",
+      "skillPath": "fallow/skills/fallow-review/SKILL.md",
+      "computedHash": "a11da2dc4a05d0ce042f9173bb0975c0f46e20125e16a53e5750a7e6c84a5e8e"
+    },
+    "fallow-setup": {
+      "source": "fallow-rs/fallow-skills",
+      "sourceType": "github",
+      "skillPath": "fallow/skills/fallow-setup/SKILL.md",
+      "computedHash": "87901ee4adda54ab0b3ceaf0e70b5d88ea568c8140f64039c6677442434460f1"
+    }
+  }
+}
